@@ -16,6 +16,7 @@ Beat That! Overdrive makes races harder hitting and more chaotic. It also fixes 
 - [Files the mod creates](#files-the-mod-creates)
 - [Troubleshooting](#troubleshooting)
 - [Building from source](#building-from-source)
+- [How BTOverdrive is made](#how-btoverdrive-is-made)
 - [Credits](#credits)
 
 ---
@@ -189,6 +190,10 @@ The source is `BTOverdrive.cpp` and the files under `src/`: one `.cpp` for each 
 i686-w64-mingw32-g++ -std=c++17 -O2 -Wall -Wextra -shared -s -static-libgcc -static-libstdc++ \
   -o BTOverdrive.asi BTOverdrive.cpp src/*.cpp -lwinmm
 ```
+
+## How BTOverdrive is made
+
+BTOverdrive is built with AI assistance for reverse engineering the game's executable and writing a good part of the code. I direct the changes, review them and test them in the actual game on Windows and Wine, with EXE checks, logging and crash diagnostics.
 
 ## Credits
 
